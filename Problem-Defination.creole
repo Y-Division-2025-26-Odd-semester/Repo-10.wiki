@@ -1,0 +1,118 @@
+# 03. NEED STATEMENT: HOME AUTOMATION , AUTOMATIC SMART BLINDS
+
+----
+
+
+
+--**3.1 QUESTION AND ANSWER**
+
+                                                    
+
+----
+
+                                                           
+
+----
+
+ Table 1. Question and Answer
+
+| ** S.NO ** |  **QUESTION**  | ** ANSWER**  |  **OBJECTIVE/FUNCTION/CONSTRAINT**  |
+|  1     |  What colour should be the blinds?  |  Neutral colours |  Objective  |
+|  2     |  How should it be operated?         |  Semiautomatic   |  Objective  |
+|  3     |  How can the blinds be blocked effectively?  |  Block the sunlight when blinds are closed  |  Functions  |
+|  4     |  Can the blinds designed in modern style?  |  Aesthetic and Style  |  Functions  |  
+|  5     |  How can the sunlight be blocked?  |  UV Protection  |  Objectives  |
+|  6     |  Does it fit to the given area?  |  Size and Width[1.5ft * 1.5ft]  |  Constraints  |
+|  7     |  What is the weight limitation?  | Weight limitation[3kg]  |  Constraints  |
+|  8     |  Does it require more energy?    |  Less energy[5-20watts]  |  Constraints  |  
+|  9    |   Can the flow of air be controlled?  |  Air flow regulation  |  Objectives  |
+|  10    |  How is the warranty of the product?  |  Durability and low maintenance  |  Objectives  |
+|  11    |  How can the blinds open and close?   | Mobile phone  |  Functions  |
+|  12   |   Can the noise get limited?  |  Noise penetration  |  Functions  |
+
+-- **3.2 BASIC SURVEY AND REQUIRMENTS**
+
+---- 
+Table 2. Observations from the Survey
+
+|**S.NO**|**OBSERVATION FROM THE SURVEY**|**REQUIREMENTS**|
+|1|Light Control|It should regulate and control light|
+|2|Privacy|It should have a proper privacy|
+|3|Easy for Operations|It should be simple and easy to use|
+|4|Safety measures|The operations carried out must be safe|
+|5|Budget friendly|It should be minimum and worth the price|
+|6|Window size and shape|Accurate measurements to be taken|
+
+--**3.3 IDENTIFYING CLIENT'S OBJECTIVES**
+
+----
+Table 3. Objectives
+|**S.NO**|**OBJECTIVES**|
+|1|It should be semi automatic|
+|2|It should take less space|
+|3|It should be user friendly|
+|4|It should control light|
+|5|It must be durable|
+
+  ** PROBLEM DEFINITION VERSION 3.1**
+
+
+//The product should be **Semi-automatic**,**user friendly**and **durable**. It is also important that it takes up **less space** and has the ability to **control light**//
+
+----
+--**3.4 IDENTIFYING CLIENT'S CONSTRAINTS**
+
+Table 4. Constraints
+|**S.NO**|**CONSTRAINTS**|
+|1|It should be budget friendly from 15000-25000|
+|2|It should occupy less space of 1.5ft * 1.5ft|
+|3|It should use less energy consumption of 5-20 watts|
+|4|It should have child safety|
+|5|It should penetrate less noise|
+|6|It should have less weight |
+|7|Waarrenty must be around 10 years|
+ 
+**PROBLEM DEFINATION VERTION 3.2**
+
+//The product should be **Semi-automatic**,**user friendly**and **durable**. It is also important that it takes up **less space** and has the ability to **control light**The product must be **budget-friendly**, with a price range of **15,000 to 25,000**. It is required to be compact, occupying a space of less than **1.5ft * 1.5ft**, and **lightweight**. The device should have **low energy consumption**, specifically between **5 and 20 watts**, and be designed to produce **minimal noise**. Additionally, it must include **child safety** features and come with a **warranty of approximately 10 years**.//
+
+----
+--**3.5 ESTABLISH FUNCTIONS
+
+Table 5. Functions
+|**S.NO**|**FUNCTION**|
+|1|Access the need of light|
+|2|Look after Insulation|
+|3|Initiate rising and closing of blinds|
+|4|Adjust the blind position|
+|5|Lock the blind in desired position required|
+|6|Give an aesthetic and modern view|
+
+**PROBLEM DEFINATION 3.3**
+
+// The product should be **Semi-automatic**,**user friendly**and **durable**. It is also important that it takes up **less space** and has the ability to **control light**The product must be **budget-friendly**, with a price range of **15,000 to 25,000**. It is required to be compact, occupying a space of less than **1.5ft * 1.5ft**, and **lightweight**. The device should have **low energy consumption**, specifically between **5 and 20 watts**, and be designed to produce **minimal noise**. Additionally, it must include **child safety** features and come with a **warranty of approximately 10 years**. The product should **access the need of light**, look after **insulation** and initiate the **rising and closing of the blinds**. It allows for the blind position to be **adjusted for the perfect angle** and **locked in the desired position**, which gives the space an **aesthetic and modern view**.//
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
