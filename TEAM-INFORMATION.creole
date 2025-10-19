@@ -1,0 +1,7 @@
+ 1} **TEAM INFORMATION**
+  
+ | **S/NO** |     **NAME**           |    **SRN**      | **ROLL NO**|
+ |    1     |  AKASH P P             |   01FE25BAR019  |    2519    |
+ |    2     |  PRAMODINI D DESHPANDE |   01FE25BAR043  |    2543    | 
+ |    3     |  KSHAMA KALWAD         |   01FE25BAR044  |    2544    |
+ |    4     |  ROHAN R REVANKAR      |   01FE25BAR020  |    2520    |
