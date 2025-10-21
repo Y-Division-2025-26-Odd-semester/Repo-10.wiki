@@ -1,5 +1,4 @@
-
-#  4.1. ESTABLISHING FUNCTIONS
+  4.1. ESTABLISHING FUNCTIONS
 
 **Table 1. List of all identified functions**
 
@@ -13,14 +12,13 @@
 
 ***
 
-#  4.2 FUNCTION TREE
+  4.2 FUNCTION TREE
 
 
 <img width="1619" height="406" alt="image" src="https://github.com/user-attachments/assets/4bf3a952-0dcf-46db-a3bc-00a2084dfa06" />
 
 ***
-
-#  4.3 MORPHOLOGICAL CHART
+ 4.3 MORPHOLOGICAL CHART
 					
 |Serial No|Subfunctions| Means 1|Means 2|Means 3|Means 4|
 |1|Up and down motion of  blinds| by thread| motors|gear system|leadscrew|
