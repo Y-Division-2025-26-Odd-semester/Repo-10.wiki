@@ -1,4 +1,5 @@
-** 1. ESTABLISHING FUNCTIONS**
+
+** 4.1. ESTABLISHING FUNCTIONS**
 
 ----
 
@@ -12,4 +13,7 @@
 |4|Rotation of the motor|
 |5|Mechanical movement of blinds|
 |6|Stops automatically at desired position|
+
+4.2 FUNCTION TREE
+
 
