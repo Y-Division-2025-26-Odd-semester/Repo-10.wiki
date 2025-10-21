@@ -1,0 +1,15 @@
+** 1. ESTABLISHING FUNCTIONS**
+
+----
+
+
+**Table 1. List of all identified functions**
+
+|**S.NO**|**FUNCTIONS**|
+|1|Commanding to open|
+|2|Signal is transmitted|
+|3|Motor is activated|
+|4|Rotation of the motor|
+|5|Mechanical movement of blinds|
+|6|Stops automatically at desired position|
+
