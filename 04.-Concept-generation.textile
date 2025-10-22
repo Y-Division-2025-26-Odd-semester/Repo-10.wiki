@@ -36,6 +36,8 @@
     2) Temperature Regulating Smart Blind
     3) Gear system Smart Blind
     4) Ultrasonic Sensor
+***
+
 
 **DESIGN 1 (SOLAR POWERED SILENT SMART BLIND)**
 <img width="688" height="651" alt="Screenshot 2025-10-22 160600" src="https://github.com/user-attachments/assets/6c606805-23d0-4302-bc36-95b5a755d98f" />
