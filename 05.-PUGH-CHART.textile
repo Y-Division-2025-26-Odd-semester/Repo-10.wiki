@@ -1,4 +1,6 @@
-**5.1   1)SCORES FOR THE FOLLOWING**
+**5.11)SCORES FOR THE FOLLOWING**
+***
+
 |**OBJECTIVES**|**WEIGHTS**|**DESIGN 1**|**DESIGN 2**|**DESIGN 3**|** DESIGN 4**|
 |**SAFETY**|9|Datum|0|+|+|
 |**EASE OF USE**|7|Datum|+|++|+|
@@ -8,10 +10,12 @@
 |**SCORE(+)|-|0|13|41|22|
 |**SCORE(-)|-|0|6|0|12|
 |**TOTAL**|-|**0**|**7**|**41**|**10**|
+***
+
    2) **JUSTIFICATION FOR THE SCORE GIVEN**
 |**DESIGN NO**|**OBJECTIVE**|**JUSTIFICATION FOR THE SCORE**|
 |**1**|SAFETY|Taken as datum|
- ||EASE OF USE|Taken as datum|
+||EASE OF USE|Taken as datum|
 ||PORTABILITY|Taken as datum|
 ||USE OF STANDARD PARTS|Taken as datum|
 ||COST|Taken as datum|
@@ -43,9 +47,14 @@
 
 **5.3  FUNCTIONAL CLUSTERING**
 
+<img width="1267" height="302" alt="Screenshot 2025-10-22 195606" src="https://github.com/user-attachments/assets/9d6a15a3-8ad1-4ece-87a1-2550332bc06d" />
+
+
 ----
 
-**5.4 INTERACTION BETWWEN THE SYSTEMS**
+**5.4 INTERACTION BETWEEN THE SYSTEMS**
+***
+
 |**S.N0**|**SUBSYSTEMS**|
 |**1**|MECHANICAL|
 |**2**|ACTUATORS|
