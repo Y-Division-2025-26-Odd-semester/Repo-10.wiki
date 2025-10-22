@@ -35,6 +35,7 @@
     1) Solar Powered Silent Smart Blind
     2) Temperature Regulating Smart Blind
     3) Gear system Smart Blind
+    4) Ultrasonic Sensor
 
 
 					
