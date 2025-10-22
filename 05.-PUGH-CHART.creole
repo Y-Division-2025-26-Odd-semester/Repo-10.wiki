@@ -1,13 +1,38 @@
 **5.1   1)SCORES FOR THE FOLLOWING**
 |**OBJECTIVES**|**WEIGHTS**|**DESIGN 1**|**DESIGN 2**|**DESIGN 3**|** DESIGN 4**|
-|**SAFETY**|9|Datum|++|+|+|
+|**SAFETY**|9|Datum|0|+|+|
 |**EASE OF USE**|7|Datum|+|++|+|
-|**PORTABILITY**|5|Datum|--|-|--|
-|**USE OF STANDARD PARTS**|6|Datum|+|++|+|
+|**PORTABILITY**|5|Datum|0|0|0|
+|**USE OF STANDARD PARTS**|6|Datum|+|++|-|
 |**COST**|6|Datum|-|+|-|
-|**SCORE(+)|-|0|27|41|22|
-|**SCORE(-)|-|0|16|5|16|
-|**TOTAL**|-|**0**|**11**|**36**|**6**|
+|**SCORE(+)|-|0|13|41|22|
+|**SCORE(-)|-|0|6|0|12|
+|**TOTAL**|-|**0**|**7**|**41**|**10**|
    2) **JUSTIFICATION FOR THE SCORE GIVEN**
-|**DESIGN NO**|**OBJECTIVE**|**
+|**DESIGN NO**|**OBJECTIVE**|**JUSTIFICATION FOR THE SCORE**|
+|**1**|SAFETY|Taken as datum|
+ ||EASE OF USE|Taken as datum|
+||PORTABILITY|Taken as datum|
+||USE OF STANDARD PARTS|Taken as datum|
+||COST|Taken as datum|
+|**2**|SAFETY|Safety here is as equal as solar panel|
+||EASE OF USE|It is more comfort to use the temperature regulator better than solar|
+||PORTABILITY|As it is window it cannot be portable|
+||USE OF STANDARD PARTS|It is more of use as it has to detect temperature and function accordingly|
+||COST|Cost of solar is much higher than temperature|
+|**3**|SAFETY|It has better safety as solar has glass panels which may hurt|
+||EASE OF USE|It is much easier to use than solar panels as you can make it semi automatic in gear system|
+||PORTABILITY|As it is window cannot be portable|
+||USE OF STANDARD PARTS|Proper gear mechanism is used|
+||COST|Cost is low compared to solar panels|
+|**4**|SAFETY|It has better safety cause it just detects sound and no touch required|
+||EASE OF USE|As it only detects sound and automatic its much easy to use than solar|
+||PORTABILITY|As it is window it cannot be carried|
+||USE OF STANDARD PARTS|There is no particular standard part so here solar panels have high in use|
+||COST|It is of less cost compared to solar panels|
+
+----
+
+
+
 
