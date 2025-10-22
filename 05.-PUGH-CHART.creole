@@ -46,3 +46,22 @@
 ----
 
 **5.4 INTERACTION BETWWEN THE SYSTEMS**
+|**S.N0**|**SUBSYSTEMS**|
+|**1**|MECHANICAL|
+|**2**|ACTUATORS|
+|**3**|SENSORS|
+
+|**SUBSYSTEM 1**|**SUBSYSTEM 2**|**SUBSYSTEM 3**|
+|**SPATIAL**|No|Yes|
+|**DATA**|Yes|No|
+|**MATERIAL**|Yes|Yes|
+
+|**SUBSYSTEM 2**|**SUBSYSTEM 1**|**SUBSYSTEM 3**|
+|**SPATIAL**|No|No|
+|**DATA**|Yes|Yes|
+|**MATERIAL**|Yes|No|
+
+|**SUBSYSTEM 3**|**SUBSYSTEM 2**|**SUBSYSTEM 1**|
+|**SPATIAL**|No|Yes|
+|**DATA**|Yes|No|
+|**MATERIAL**|No|No|
