@@ -1,4 +1,4 @@
-**5.1 1)SCORES FOR THE FOLLOWING**
+**5.1   1)SCORES FOR THE FOLLOWING**
 |**OBJECTIVES**|**WEIGHTS**|**DESIGN 1**|**DESIGN 2**|**DESIGN 3**|** DESIGN 4**|
 |**SAFETY**|9|Datum|++|+|+|
 |**EASE OF USE**|7|Datum|+|++|+|
@@ -7,7 +7,7 @@
 |**COST**|6|Datum|-|+|-|
 |**SCORE(+)|-|0|27|41|22|
 |**SCORE(-)|-|0|16|5|16|
-|**TOTAL**|-|0|11|36|6|
+|**TOTAL**|-|**0**|**11**|**36**|**6**|
    2) **JUSTIFICATION FOR THE SCORE GIVEN**
 
 
