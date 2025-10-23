@@ -6,14 +6,6 @@
 
 --**3.1 QUESTION AND ANSWER**
 
-                                                    
-
-----
-
-                                                           
-
-----
-
  Table 1. Question and Answer
 
 | ** S.NO ** |  **QUESTION**  | ** ANSWER**  |  **OBJECTIVE/FUNCTION/CONSTRAINT**  |
@@ -36,9 +28,14 @@
 |17|What is the warranty?|For 10 years|Constraint|
 |18|How can I get a proper Air?|Insulation and Ventilation|Fumction|
 
+
+----
+
+
+
 -- **3.2 BASIC SURVEY AND REQUIRMENTS**
 
----- 
+
 Table 2. Observations from the Survey
 
 |**S.NO**|**OBSERVATION FROM THE SURVEY**|**REQUIREMENTS**|
@@ -49,9 +46,13 @@ Table 2. Observations from the Survey
 |5|Budget friendly|It should be minimum and worth the price|
 |6|Window size and shape|Accurate measurements to be taken|
 
---**3.3 IDENTIFYING CLIENT'S OBJECTIVES**
 
 ----
+
+
+
+--**3.3 IDENTIFYING CLIENT'S OBJECTIVES**
+
 Table 3. Objectives
 |**S.NO**|**OBJECTIVES**|
 |1|It should be semi automatic|
@@ -81,10 +82,9 @@ Table 4. Constraints
  
 **PROBLEM DEFINATION VERTION 3.2**
 
-//The product should be **Semi-automatic**,**user friendly**and **durable**. It is also important that it takes up **less space** and has the ability to **control light**The product must be **budget-friendly**, with a price range of **15,000 to 25,000**. It is required to be compact, occupying a space of less than **1.5ft * 1.5ft**, and **lightweight**. The device should have **low energy consumption**, specifically between **5 and 20 watts**, and be designed to produce **minimal noise**. Additionally, it must include **child safety** features and come with a **warranty of approximately 10 years**.//
-
+// The design for this smart blind project require a budget-friendly solution, with the total cost needing to stay between 15,000 and 25,000. Physically, the design must be lightweight and compact, not exceeding a space of 1.5 ft x 1.5 ft. Operational constraints prioritize efficiency and safety: the blind must maintain low energy consumption, drawing only 5-20 watts, and must be designed to penetrate less noise. A mandatory feature is child safety. Finally, the product needs to demonstrate high reliability, backed by a lengthy warranty of around 10 years.//
 ----
---**3.5 ESTABLISH FUNCTIONS
+--**3.5 **ESTABLISH FUNCTIONS**
 
 Table 5. Functions
 |**S.NO**|**FUNCTION**|
@@ -97,14 +97,17 @@ Table 5. Functions
 
 **PROBLEM DEFINATION 3.3**
 
-// The product should be **Semi-automatic**,**user friendly**and **durable**. It is also important that it takes up **less space** and has the ability to **control light**The product must be **budget-friendly**, with a price range of **15,000 to 25,000**. It is required to be compact, occupying a space of less than **1.5ft * 1.5ft**, and **lightweight**. The device should have **low energy consumption**, specifically between **5 and 20 watts**, and be designed to produce **minimal noise**. Additionally, it must include **child safety** features and come with a **warranty of approximately 10 years**. The product should **access the need of light**, look after **insulation** and initiate the **rising and closing of the blinds**. It allows for the blind position to be **adjusted for the perfect angle** and **locked in the desired position**, which gives the space an **aesthetic and modern view**.//
+// This design uses a Solar Power Variant to run a Silent Motor with a Lead Screw Mechanism for quiet, precise movement, fulfilling the function to adjust the blind position. Cloud Integration Electronics enable remote control, and a Light sensor helps the system access the need of light and look after insulation. For safety, IR Proximity Sensors halt the blind instantly if an obstruction is detected.//
+
+----
 
 
 
+**PROBLEM DEFINATION 3.4**
 
+//This design is engineered to be Semi-Automatic, user friendly, durable, and aesthetically pleasing, while effectively functioning to control light and ensure low maintenance. This aspirational design is bound by practical constraints: it must be budget-friendly (costing 15,000–25,000), lightweight, occupy less space (under 1.5 ft x 1.5 ft), and meet performance standards of low energy consumption (5–20 watts) and less noise penetration. A 10-year warranty and mandated child safety further underscore the required reliability. To meet these goals, the system utilizes a Solar Power Variant to run a Silent Motor with a Lead Screw Mechanism for quiet, precise movement, allowing it to adjust the blind position. Cloud Integration Electronics enable seamless remote control, while an integrated Light sensor helps the system access the need of light and look after insulation. Finally, IR Proximity Sensors are included for safety, halting the blind instantly if an obstruction is detected.//
 
-
-
+----
 
 
 
