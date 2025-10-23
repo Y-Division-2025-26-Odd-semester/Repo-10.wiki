@@ -1,5 +1,4 @@
-** 2). PERTINENT INFROMATION GATHERING****
-
+ 2). PERTINENT INFROMATION GATHERING
 ----
 
 
@@ -8,7 +7,59 @@
 
 
 
-02.1-GATHERING PERTINENT INFORMATION
+**02.1-GATHERING PERTINENT INFORMATION****
+  
+   Pertinent Information about control movements of  automatic curtain blinds are mainly through two means
+
+**1. Slat Tilt Control **(Light and Privacy Regulation)
+This is the rotation of the individual slats to adjust the amount of light entering the room.
+
+   }-Mechanism: A dedicated motor (often a small tubular motor) drives a tilter mechanism (like a rotating drum or shaft).
+
+   }-Action: The rotation of the motor/shaft moves the ladder cords or tapes that support the slats. Since the ladder cords are in a fixed loop, moving one side up and the other down causes all the slats to rotate in unison.
+
+   }-Control Points:
+
+Fine Adjustment: Allows for precise rotation of the slats to any angle between fully open (flat) and fully closed (usually around 90 degrees).
+
+Preset Positions: The system can be programmed to stop at preferred angles, such as a "daylight" or "privacy" position.
+
+
+Automatic Venetian curtain blinds control movement through two main, independent functions, both operated by a discreet electric motor system housed within the headrail:
+
+1. Slat Tilt Control (Light and Privacy Regulation)
+This is the rotation of the individual slats to adjust the amount of light entering the room.
+
+Mechanism: A dedicated motor (often a small tubular motor) drives a tilter mechanism (like a rotating drum or shaft).
+
+Action: The rotation of the motor/shaft moves the ladder cords or tapes that support the slats. Since the ladder cords are in a fixed loop, moving one side up and the other down causes all the slats to rotate in unison.
+
+Control Points:
+
+Fine Adjustment: Allows for precise rotation of the slats to any angle between fully open (flat) and fully closed (usually around 90 degrees).
+
+Preset Positions: The system can be programmed to stop at preferred angles, such as a "daylight" or "privacy" position.
+
+**2. Blind Lift/Lower Control** (Height Adjustment)
+This is the movement of the entire blind up or down to cover or uncover the window.
+
+}-**Mechanism**: The main motor (which may be the same or a separate motor from the tilt) is connected to a spool or cord take-up system.
+
+}-**Action:**
+
+-Lifting: The motor rotates the spool to wind up the lift cords that run vertically through the slats, pulling the bottom rail and the entire stack of slats up to the headrail.
+
+-Lowering: The motor rotates in reverse to release the lift cords, allowing the blind to drop down under gravity in a controlled manner.
+
+}-**Control Points:**
+
+Full Range: Moving the blind fully up or fully down.
+
+Mid-Positions/Favorites: The motor controller can be programmed to stop at any desired intermediate height.
+
+Limit Switches: Electronic or mechanical limit switches are used to define the precise maximum 'up' and maximum 'down' travel points.
+
+
 
 
 ----
@@ -17,7 +68,8 @@
 
 
 
-02.2-THE BASIC COMPONENTS
+**02.2-THE BASIC COMPONENTS****
+
   
 |Sl. No. |  Components or Parts used      | Mechanism/working Principle   Identified | Links|
 ||Electronics - Mechanical|||
