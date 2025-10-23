@@ -1,0 +1,32 @@
+** 2). PERTINENT INFROMATION GATHERING****
+
+----
+
+
+
+
+
+
+
+02.1-GATHERING PERTINENT INFORMATION
+
+
+----
+
+
+
+
+
+02.2-THE BASIC COMPONENTS
+  
+|Sl. No. |  Components or Parts used      | Mechanism/working Principle   Identified | Links|
+||Electronics - Mechanical|||
+|1 | Wi-Fi Module - Drive Motor | Wireless Control and Movement: Enables remote   operation and data exchange (IoT integration) via Wi-Fi network to drive the   blind's motor. |  
+|2 | Light Sensor , Slat Tilt Mechanism | Sunlight Adaptation: Automatically measures   ambient light to adjust the slat angle for optimal brightness or UV   blockage. ||
+|3 | Rechargeable Battery , Gearbox / Gear   System | Power and Torque Conversion: Stores   electrical energy for cordless operation; the gearbox converts the motor's   speed into necessary torque for heavy lifting/tilting. ||
+|4 | Ultrasonic Sensor , Thread/Cord and   Pulley | Obstacle Detection (Safety): Emits sound   waves to detect nearby objects, stopping the linear motion (up/down)   to prevent damage. | 
+|5 | DC Motor Controller , Leadscrew | Precision Linear   Motion: Controls the motor speed and direction for accurate vertical   positioning of the blinds using the leadscrew principle ||
+|6 | Motion Sensor , Rubber Vibration   Pads | Security and   Noise Reduction: Detects movement (for security or pre-emptive opening);   pads dampen motor and system vibrations. ||
+|7 | Bluetooth Module , Limit Switch | Local Control and Safety Cut-off: Allows direct short-range   communication with a phone; the switch physically cuts power when the   blind reaches its maximum travel (end stop). ||
+
+
