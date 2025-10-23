@@ -20,15 +20,21 @@
 |  1     |  What colour should be the blinds?  |  Neutral colours |  Objective  |
 |  2     |  How should it be operated?         |  Semiautomatic   |  Objective  |
 |  3     |  How can the blinds be blocked effectively?  |  Block the sunlight when blinds are closed  |  Functions  |
-|  4     |  Can the blinds designed in modern style?  |  Aesthetic and Style  |  Functions  |  
+|  4     |  Can the blinds designed in modern style?  |  Aesthetic and Style  |  Objective |  
 |  5     |  How can the sunlight be blocked?  |  UV Protection  |  Objectives  |
-|  6     |  Does it fit to the given area?  |  Size and Width[1.5ft * 1.5ft]  |  Constraints  |
-|  7     |  What is the weight limitation?  | Weight limitation[3kg]  |  Constraints  |
-|  8     |  Does it require more energy?    |  Less energy[5-20watts]  |  Constraints  |  
+|  6     |  Does it fit to the given area?  | [1.5ft * 1.5ft]  |  Constraints  |
+|  7     |  What is the weight limitation?  | [3kg]  |  Constraints  |
+|  8     |  Does it require more energy?    |  [5-20watts]  |  Constraints  |  
 |  9    |   Can the flow of air be controlled?  |  Air flow regulation  |  Objectives  |
 |  10    |  How is the warranty of the product?  |  Durability and low maintenance  |  Objectives  |
-|  11    |  How can the blinds open and close?   | Mobile phone  |  Functions  |
+|  11    |  How can the blinds open and close?   | Remote Control |  Functions  |
 |  12   |   Can the noise get limited?  |  Noise penetration  |  Functions  |
+|13|Is it safe for children?|Safety Regulators/Child safety|Constraint|
+|14|Does it harm the environment?|Eco friendly|Objective|
+|15|How can the blinds be blocked through sunlight|Light Control System|Objective|
+|16|How much is the budget range?|15000Rs-25000|Constraint|
+|17|What is the warranty?|For 10 years|Constraint|
+|18|How can I get a proper Air?|Insulation and Ventilation|Fumction|
 
 -- **3.2 BASIC SURVEY AND REQUIRMENTS**
 
@@ -52,12 +58,13 @@ Table 3. Objectives
 |2|It should take less space|
 |3|It should be user friendly|
 |4|It should control light|
-|5|It must be durable|
+|5|It must be durable and have low maintenance|
+|6|Aesthetic and style|
 
   ** PROBLEM DEFINITION VERSION 3.1**
 
 
-//The product should be **Semi-automatic**,**user friendly**and **durable**. It is also important that it takes up **less space** and has the ability to **control light**//
+//The design should be **Semi-Automatic**,take up **less space**,**be user friendly**, and **control light**,while also being **durable**,**low maintenance**,and **aesthetically** pleasing//
 
 ----
 --**3.4 IDENTIFYING CLIENT'S CONSTRAINTS**
@@ -85,8 +92,8 @@ Table 5. Functions
 |2|Look after Insulation|
 |3|Initiate rising and closing of blinds|
 |4|Adjust the blind position|
-|5|Lock the blind in desired position required|
-|6|Give an aesthetic and modern view|
+|5|Noice penetration|
+
 
 **PROBLEM DEFINATION 3.3**
 
