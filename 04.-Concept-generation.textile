@@ -24,7 +24,8 @@
  4.3 MORPHOLOGICAL CHART					
 
 
-<img width="1218" height="597" alt="image" src="https://github.com/user-attachments/assets/f2201c40-609e-492c-ad4d-fabf2354883a" />
+<img width="1205" height="429" alt="image" src="https://github.com/user-attachments/assets/5de32adf-633e-42d1-86de-03ebed5350b1" />
+
 
 ***
 4.4 GENERATED CONCEPTS
@@ -48,7 +49,7 @@
 ***
 
 **DESIGN 3(GEAR SYSTEM SMART BLINDS)**
-<img width="817" height="848" alt="image" src="https://github.com/user-attachments/assets/052a68d7-a708-4fd0-ba78-dc8168ced660" />
+
 ***
 
 **DESIGN 4(BLINDS USING ULTRA SONIC)**
