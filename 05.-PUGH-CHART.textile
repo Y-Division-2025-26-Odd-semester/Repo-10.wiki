@@ -38,7 +38,7 @@
 ----
 **5.2  SELECTED DESIGN**
 **GEAR SYSTEM SMART BLINDS**
-<img width="817" height="848" alt="image" src="https://github.com/user-attachments/assets/2f23be3b-c6d6-40d5-bddd-cbf91a239276" />
+
 
 
 
@@ -60,21 +60,21 @@
 ***
 
 |**S.N0**|**SUBSYSTEMS**|
-|**1**|MECHANICAL|
-|**2**|ACTUATORS|
-|**3**|SENSORS|
+|**1**|HEIGHT ADJUSTMENTS|
+|**2**|BLIND ANGLE ADJUSTMENTS|
+|**3**|WINDOW(OPEN AND CLOSE)|
 
 |**SUBSYSTEM 1**|**SUBSYSTEM 2**|**SUBSYSTEM 3**|
-|**SPATIAL**|No|Yes|
-|**DATA**|Yes|No|
-|**MATERIAL**|Yes|Yes|
+|**SPATIAL**|Yes|Yes|
+|**DATA**|Yes|Yes|
+|**MATERIAL**|No|No|
 
 |**SUBSYSTEM 2**|**SUBSYSTEM 1**|**SUBSYSTEM 3**|
-|**SPATIAL**|No|No|
+|**SPATIAL**|Yes|Yes|
 |**DATA**|Yes|Yes|
-|**MATERIAL**|Yes|No|
+|**MATERIAL**|No|No|
 
 |**SUBSYSTEM 3**|**SUBSYSTEM 2**|**SUBSYSTEM 1**|
-|**SPATIAL**|No|Yes|
-|**DATA**|Yes|No|
+|**SPATIAL**|Yes|Yes|
+|**DATA**|Yes|Yes|
 |**MATERIAL**|No|No|
