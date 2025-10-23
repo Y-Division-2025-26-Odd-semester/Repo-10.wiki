@@ -21,14 +21,9 @@
 ***
 
  4.3 MORPHOLOGICAL CHART					
-|Serial No|Subfunctions| Means 1|Means 2|Means 3|Means 4|
-|1|Up and down motion of  blinds| by thread| motors|gear system|leadscrew|
-|2|smart sensors | light | temperature| motion|	time|
-|3|connectivity and integration	| wifi| bluetooth|compatibility|cloud inntegration|
-|4|power consuming| Rechargable battery|AC power supply|Solar power varient|	Magnetic power|
-|5|Obstracle Detection| Ultra sonic  | IR proximity sorens|Limit Switch	|Current sensor|
-|6|Noise Penetration| Silent motor | Rubber vibration pads|Sound insulated |housing Nylon/PTFE gears|
-***
+
+
+<img width="1218" height="597" alt="image" src="https://github.com/user-attachments/assets/f2201c40-609e-492c-ad4d-fabf2354883a" />
 
 ***
 4.4 GENERATED CONCEPTS
