@@ -40,7 +40,7 @@
 Table 2. Observations from the Survey
 
 |**S.NO**|**OBSERVATION FROM THE SURVEY**|**REQUIREMENTS**|
-|1|Light Control|It should regulate and control light|
+|1|Light and air Control|It should regulate and control flow of air and light|
 |2|Privacy|It should have a proper privacy|
 |3|Easy for Operations|It should be simple and easy to use|
 |4|Safety measures|The operations carried out must be safe|
@@ -58,10 +58,11 @@ Table 3. Objectives
 |**S.NO**|**OBJECTIVES**|
 |1|It should be semi automatic|
 |2|It should take less space|
-|3|It should be user friendly|
+|3|It should be user friendly and eco friendly|
 |4|It should control light|
 |5|It must be durable and have low maintenance|
 |6|Aesthetic and style|
+|7|UV Protection
 
   ** PROBLEM DEFINITION VERSION 3.1**
 
