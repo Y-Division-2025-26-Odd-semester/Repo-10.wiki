@@ -21,7 +21,7 @@
 |  10    |  How is the warranty of the product?  |  Durability and low maintenance  |  Objectives  |
 |  11    |  How can the blinds open and close?   | Remote Control |  Functions  |
 |  12   |   Can the noise get limited?  |  Noise penetration  |  Functions  |
-|13|Is it safe for children?|Safety Regulators/Child safety|Constraint|
+|13|Is it safe for children?|Safety Regulators/Child safety|objective|
 |14|Does it harm the environment?|Eco friendly|Objective|
 |15|How can the blinds be blocked through sunlight|Light Control System|Objective|
 |16|How much is the budget range?|15000Rs-25000|Constraint|
@@ -80,10 +80,9 @@ Table 4. Constraints
 |1|It should be budget friendly from 15000-25000|
 |2|It should occupy less space of 1.5ft * 1.5ft|
 |3|It should use less energy consumption of 5-20 watts|
-|4|It should have child safety|
-|5|It should penetrate less noise|
-|6|It should have less weight |
-|7|Waarrenty must be around 10 years|
+|4|It should penetrate less noise|
+|5|It should weigh around between 2-7 kgs |
+|6|Warranty must be around 10 years|
  
 **PROBLEM DEFINATION VERTION 3.2**
 
