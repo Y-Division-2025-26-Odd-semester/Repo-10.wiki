@@ -80,7 +80,7 @@ Table 4. Constraints
 |1|It should be budget friendly from 15000-25000|
 |2|It should occupy less space of 1.5ft * 1.5ft|
 |3|It should use less energy consumption of 5-20 watts|
-|4|It should penetrate less noise|
+|4|It should penetrate a frequency of 10hz to 200hz|
 |5|It should weigh around between 2-7 kgs |
 |6|Warranty must be around 10 years|
  
