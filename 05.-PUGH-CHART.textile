@@ -2,10 +2,10 @@
 ***
 
 |**OBJECTIVES**|**WEIGHTS**|**DESIGN 1**|**DESIGN 2**|**DESIGN 3**|** DESIGN 4**|
-|**SAFETY**|9|Datum|0|+|+|
-|**EASE OF USE**|7|Datum|+|++|+|
-|**PORTABILITY**|5|Datum|0|0|0|
-|**USE OF STANDARD PARTS**|6|Datum|+|++|-|
+|**SEMIATOMATIC**|9|Datum|0|+|+|
+|**UV PROTECTION**|7|Datum|+|++|+|
+|**CONTROL LIGHTS**|5|Datum|0|0|0|
+|**LESS SPACE**|6|Datum|+|++|-|
 |**COST**|6|Datum|-|+|-|
 |**SCORE(+)|-|0|13|41|22|
 |**SCORE(-)|-|0|6|0|12|
@@ -14,25 +14,25 @@
 
    2) **JUSTIFICATION FOR THE SCORE GIVEN**
 |**DESIGN NO**|**OBJECTIVE**|**JUSTIFICATION FOR THE SCORE**|
-|**1**|SAFETY|Taken as datum|
-||EASE OF USE|Taken as datum|
-||PORTABILITY|Taken as datum|
-||USE OF STANDARD PARTS|Taken as datum|
+|**1**|SEMIAUTOMATIC|Taken as datum|
+||UV PROTECTION|Taken as datum|
+||CONTOL LIGHTS|Taken as datum|
+||LESS SPACE|Taken as datum|
 ||COST|Taken as datum|
-|**2**|SAFETY|Safety here is as equal as solar panel|
-||EASE OF USE|It is more comfort to use the temperature regulator better than solar|
-||PORTABILITY|As it is window it cannot be portable|
-||USE OF STANDARD PARTS|It is more of use as it has to detect temperature and function accordingly|
+|**2**|SEMIAUTOMATIC|Semiautomatic here is as equal as solar panel|
+||UV PROTECTION|It is better UV protection than solar panel as it detects room temperature|
+||CONTROL LIGHTS|Both the designs control the equakl lights|
+||LESS SPACE|It requires less space than solar panels|
 ||COST|Cost of solar is much higher than temperature|
-|**3**|SAFETY|It has better safety as solar has glass panels which may hurt|
-||EASE OF USE|It is much easier to use than solar panels as you can make it semi automatic in gear system|
-||PORTABILITY|As it is window cannot be portable|
-||USE OF STANDARD PARTS|Proper gear mechanism is used|
+|**3**|SEMI AUTOMATIC|It has better automatic sensors used compared to solar panels|
+||UV PROTECTION|It blocks better UV rays as the blinds adjust by the outer environment than the solar panels|
+||CONTROL LIGHTS|It controls the equal light as solar panels|
+||LESS SPACE|It reqires less place than solar panels|
 ||COST|Cost is low compared to solar panels|
-|**4**|SAFETY|It has better safety cause it just detects sound and no touch required|
-||EASE OF USE|As it only detects sound and automatic its much easy to use than solar|
-||PORTABILITY|As it is window it cannot be carried|
-||USE OF STANDARD PARTS|There is no particular standard part so here solar panels have high in use|
+|**4**|SEMIAUTOMATIC|It has better semi automatic system as Ultra sonic sensors are used|
+||UV PROTECTION|It protects better UV rays than solar panels|
+||LIGHT CONTROL|It controls same light as solar panels|
+||LESS SPACE|It takes more space than solar panels|
 ||COST|It is of less cost compared to solar panels|
 
 ----
@@ -66,17 +66,17 @@
 |**2**|BLIND ANGLE ADJUSTMENTS|
 |**3**|WINDOW(OPEN AND CLOSE)|
 
-|**SUBSYSTEM 1**|**SUBSYSTEM 2**|**SUBSYSTEM 3**|
+**HEIGHT ADJUSTMENTS**|**BLIND ANGLE ADJUSTMENTS**|**WINDOW(OPEN AND CLOSE**|
 |**SPATIAL**|Yes|Yes|
 |**DATA**|Yes|Yes|
 |**MATERIAL**|No|No|
 
-|**SUBSYSTEM 2**|**SUBSYSTEM 1**|**SUBSYSTEM 3**|
+|**BLIND ANGLE ADJUSTMENTS**|**HEIGHT ADJUSTMENTS**|**WINDOW(OPEN AND CLOSE)**|
 |**SPATIAL**|Yes|Yes|
 |**DATA**|Yes|Yes|
 |**MATERIAL**|No|No|
 
-|**SUBSYSTEM 3**|**SUBSYSTEM 2**|**SUBSYSTEM 1**|
+|**WINDOW(OPEN AND CLOSE)**|**BLIND ANGLE ADJUSTMENTS**|**HEIGHT ADJUSTMENTS**|
 |**SPATIAL**|Yes|Yes|
 |**DATA**|Yes|Yes|
 |**MATERIAL**|No|No|
