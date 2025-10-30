@@ -95,8 +95,8 @@ Table 5. Functions
 |**S.NO**|**FUNCTION**|
 |1|Access the need of light|
 |2|Look after Insulation and ventilation|
-|3|Initiate rising and closing of blinds|
-|4|Adjust the blind angles and height|
+|3|Adjust rising and closing of blinds|
+|4|Adjust the blind angle|
 |5|Noise penetration|
 |6|Block the sunlight when blinds are closed|
 |7|Remote control|
