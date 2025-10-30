@@ -110,10 +110,29 @@ Table 5. Functions
 
 
 **PROBLEM DEFINATION 3.4**
-
-//This design is engineered to be Semi-Automatic, user friendly, durable, and aesthetically pleasing, while effectively functioning to control light and ensure low maintenance. This aspirational design is bound by practical constraints: it must be budget-friendly (costing 15,000–25,000), lightweight, occupy less space (under 1.5 ft x 1.5 ft), and meet performance standards of low energy consumption (5–20 watts) and less noise penetration. A 10-year warranty and mandated child safety further underscore the required reliability. To meet these goals, the system utilizes a Solar Power Variant to run a Silent Motor with a Lead Screw Mechanism for quiet, precise movement, allowing it to adjust the blind position. Cloud Integration Electronics enable seamless remote control, while an integrated Light sensor helps the system access the need of light and look after insulation. Finally, IR Proximity Sensors are included for safety, halting the blind instantly if an obstruction is detected.//
+//This prototype is designed to be semi automatic, aesthetically pleasing with neutral colours, with low maintainance and high durability, which protects the users from UV rays and helps in airflow regulation, ensures child safety, eco friendly, with light control system.
+It mainly focuses on the purposes like, to block the sunlight when blinds are closed, controlled with remote, reduces noise penetration, adjusts the height and blind angles, access the need of light when the blinds are open, initiate rising and closing of blinds, and to balance insulation and ventilation. This is limited to build within an area of 1.5ft*1.5ft, weighing 3kgs, consume about 5-20 watts of power and the budget range should be of 15000rs to 25000rs with the durability of 10 years.
 
 ----
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
