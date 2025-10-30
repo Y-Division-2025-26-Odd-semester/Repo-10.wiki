@@ -4,12 +4,13 @@
 **Table 1. List of all identified functions****Table 1. List of all identified functions**
 
 |**S.NO**|**FUNCTIONS**|
-|1|Commanding to open|
-|2|Signal is transmitted|
-|3|Motor is activated|
-|4|Rotation of the motor|
-|5|Mechanical movement of blinds|
-|6|Stops automatically at desired position|
+|1|Access the need of light|
+|2|Looh after insulation and ventilation|
+|3|Adjust raising and closing of blinds|
+|4|Adjust the blind angle|
+|5|Noice Penetration|
+|6|Block the sunlight when blinds are closed|
+|7|Remote Control|
 
 ***
 
