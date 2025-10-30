@@ -86,7 +86,7 @@ Table 4. Constraints
  
 **PROBLEM DEFINATION VERTION 3.2**
 
-// The design for this smart blind project require a budget-friendly solution, with the total cost needing to stay between 15,000 and 25,000. Physically, the design must be lightweight and compact, not exceeding a space of 1.5 ft x 1.5 ft. Operational constraints prioritize efficiency and safety: the blind must maintain low energy consumption, drawing only 5-20 watts, and must be designed to penetrate less noise. A mandatory feature is child safety. Finally, the product needs to demonstrate high reliability, backed by a lengthy warranty of around 10 years.//
+// The design for this smart blind project require a budget-friendly solution, with the total cost needing to stay between 15,000 and 25,000. It should also penetrate with the frequency of 10Hz to 200Hz. Physically, the design must be lightweight and compact, not exceeding a space of 1.5 ft x 1.5 ft. Operational constraints prioritize efficiency and safety: the blind must maintain low energy consumption, drawing only 5-20 watts, and must be designed to penetrate less noise. A mandatory feature is child safety. Finally, the product needs to demonstrate high reliability, backed by a lengthy warranty of around 10 years.//
 ----
 --**3.5 **ESTABLISH FUNCTIONS**
 
@@ -111,7 +111,7 @@ Table 5. Functions
 
 **PROBLEM DEFINATION 3.4**
 //This prototype is designed to be semi automatic, aesthetically pleasing with neutral colours, with low maintainance and high durability, which protects the users from UV rays and helps in airflow regulation, ensures child safety, eco friendly, with light control system.
-It mainly focuses on the purposes like, to block the sunlight when blinds are closed, controlled with remote, reduces noise penetration, adjusts the height and blind angles, access the need of light when the blinds are open, initiate rising and closing of blinds, and to balance insulation and ventilation. This is limited to build within an area of 1.5ft*1.5ft, weighing 3kgs, consume about 5-20 watts of power and the budget range should be of 15000rs to 25000rs with the durability of 10 years.
+It mainly focuses on the purposes like, to block the sunlight when blinds are closed, controlled with remote, reduces noise penetration, adjusts the height and blind angles, access the need of light when the blinds are open, initiate rising and closing of blinds, and to balance insulation and ventilation. This is limited to build within an area of 1.5ft*1.5ft, weighing 3kgs, having the frequency of 10Hz to 200Hz, consume about 5-20 watts of power and the budget range should be of 15000rs to 25000rs with the durability of 10 years.
 
 ----
 
