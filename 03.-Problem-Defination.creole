@@ -27,6 +27,7 @@
 |16|How much is the budget range?|15000Rs-25000|Constraint|
 |17|What is the warranty?|For 10 years|Constraint|
 |18|How can I get a proper Air?|Insulation and Ventilation|Fumction|
+|
 
 
 ----
