@@ -17,7 +17,7 @@
 |  6     |  Does it fit to the given area?  | [1.5ft * 1.5ft]  |  Constraints  |
 |  7     |  What is the weight limitation?  | [3kg]  |  Constraints  |
 |  8     |  Does it require more energy?    |  [5-20watts]  |  Constraints  |  
-|  9    |   Can the flow of air be controlled?  |  Air flow regulation  |  Objectives  |
+|  9     |   Can the flow of air be controlled?  |  Air flow regulation  |  Objectives  |
 |  10    |  How is the warranty of the product?  |  Durability and low maintenance  |  Objectives  |
 |  11    |  How can the blinds open and close?   | Remote Control |  Functions  |
 |  12   |   Can the noise get limited?  |  Noise penetration  |  Functions  |
@@ -28,6 +28,8 @@
 |17|What is the warranty?|For 10 years|Constraint|
 |18|How can I get a proper Air?|Insulation and Ventilation|Function|
 |19|How is the prototype semi automatic?|adjusts the height and blind angles|Function|
+|20|How does the window work?|Initiate rising and closing of the blinds|Function|
+|21|What is the main purpose of the window?|To access the need of light|Function|
 
 
 ----
@@ -58,11 +60,12 @@ Table 3. Objectives
 |**S.NO**|**OBJECTIVES**|
 |1|It should be semi automatic|
 |2|It should take less space|
-|3|It should be user friendly and eco friendly|
+|3|It should be eco friendly|
 |4|It should control light|
 |5|It must be durable and have low maintenance|
 |6|Aesthetic and style|
-|7|UV Protection
+|7|UV Protection|
+|8|Neutral colours|
 
   ** PROBLEM DEFINITION VERSION 3.1**
 
@@ -91,10 +94,12 @@ Table 4. Constraints
 Table 5. Functions
 |**S.NO**|**FUNCTION**|
 |1|Access the need of light|
-|2|Look after Insulation|
+|2|Look after Insulation and ventilation|
 |3|Initiate rising and closing of blinds|
-|4|Adjust the blind position|
-|5|Noice penetration|
+|4|Adjust the blind angles and height|
+|5|Noise penetration|
+|6|Block the sunlight when blinds are closed|
+|7|Remote control|
 
 
 **PROBLEM DEFINATION 3.3**
