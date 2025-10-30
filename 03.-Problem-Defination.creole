@@ -26,8 +26,8 @@
 |15|How can the blinds be blocked through sunlight|Light Control System|Objective|
 |16|How much is the budget range?|15000Rs-25000|Constraint|
 |17|What is the warranty?|For 10 years|Constraint|
-|18|How can I get a proper Air?|Insulation and Ventilation|Fumction|
-|
+|18|How can I get a proper Air?|Insulation and Ventilation|Function|
+|19|How is the prototype semi automatic?|adjusts the height and blind angles|Function|
 
 
 ----
