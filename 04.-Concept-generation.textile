@@ -56,5 +56,7 @@
 ***
 
 **DESIGN 4(BLINDS USING ULTRA SONIC)**
-![WhatsApp Image 2026-01-10 at 19 06 51](https://github.com/user-attachments/assets/95fb6c09-0862-4d45-9740-af3d8a0e210c)
+<img width="512" height="683" alt="design 4" src="https://github.com/user-attachments/assets/b9c7357d-369d-4fbf-ace8-574320c37a71" />
+
+
 
