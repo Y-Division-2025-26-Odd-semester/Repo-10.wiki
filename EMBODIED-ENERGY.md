@@ -1,1 +1,1 @@
-<img width="1391" height="437" alt="ee calculations" src="https://github.com/user-attachments/assets/84bf5ae5-e138-4e0a-8fa8-8ada2b2b2054" />
+<img width="1104" height="435" alt="image" src="https://github.com/user-attachments/assets/91e0e77a-f29e-475f-bb50-b5ada5964e53" />
