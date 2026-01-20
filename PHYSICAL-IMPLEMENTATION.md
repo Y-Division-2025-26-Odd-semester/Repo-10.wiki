@@ -12,7 +12,7 @@
 
 
 **ASSEMBLY**
-<img width="444" height="537" alt="Screenshot 2026-01-19 225117" src="https://github.com/user-attachments/assets/66c63fb5-ca0f-4b02-8d2e-cd6d9f1e6225" />
+<img width="480" height="642" alt="assembly final" src="https://github.com/user-attachments/assets/8830f17a-2d96-474a-876f-e5567f1ae016" />
 
 
 
